@@ -18926,14 +18926,14 @@
 		(layer "F.Cu")
 		(uuid "e9264b46-df54-471c-af2e-dc1c70ce41be")
 		(transform
-			(translate 65 4.5)
+			(translate 63.5 4.5)
 			(rotate 90)
 			(scale 1 1)
 		)
 		(descr "Through hole straight pin header, 2x03, 2.54mm pitch, double rows")
 		(tags "Through hole pin header THT 2x03 2.54mm double row")
 		(property "Reference" "J9"
-			(at 22.63 1.79 90)
+			(at 22.63 3.29 90)
 			(layer "F.SilkS")
 			(uuid "182bff04-b1b5-4607-81f1-584894dde82b")
 			(effects
@@ -18944,7 +18944,7 @@
 			)
 		)
 		(property "Value" "Conn_02x03_Odd_Even"
-			(at 22.63 11.63 90)
+			(at 22.63 13.13 90)
 			(layer "F.Fab")
 			(uuid "60d00b78-a8b7-4e80-b835-4388dccd12ad")
 			(effects
@@ -18955,7 +18955,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.36 4.17 90)
+			(at 21.36 5.67 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fbe21f9-b17c-4a35-972a-022dc8743fef")
@@ -18966,7 +18966,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 21.36 4.17 90)
+			(at 21.36 5.67 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce4f5daa-bdfa-4d13-afda-23f4d847d7dd")
@@ -18980,7 +18980,7 @@
 			(at 0 0 90)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "633553bf-77e8-4565-bf2a-b25edcdd07bb")
+			(uuid "bae09cbe-efd9-4c9c-8cd4-16cbacf29399")
 			(effects
 				(font
 					(size 1 1)

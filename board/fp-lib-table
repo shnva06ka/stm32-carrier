@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "BluePill_Carrier") (type "KiCad") (uri "${KIPRJMOD}/BluePill_Carrier.pretty") (options "") (descr ""))
+)

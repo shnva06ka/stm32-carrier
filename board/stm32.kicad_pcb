@@ -20482,6 +20482,50 @@
 			)
 		)
 	)
+	(gr_circle
+		(center 4.5 4.5)
+		(end 7 4.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "b53bfc49-4318-4b08-a3dd-db93790dbe9e")
+	)
+	(gr_circle
+		(center 4.5 90.5)
+		(end 7 90.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bc5d8205-d619-4665-9b3e-26e94f6f39b0")
+	)
+	(gr_circle
+		(center 90.5 4.5)
+		(end 93 4.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "26cadde0-1f2a-455e-b93e-77ff1b3b6563")
+	)
+	(gr_circle
+		(center 90.5 90.5)
+		(end 93 90.5)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c8189bd9-9cf5-41ba-a041-a4fb349c974b")
+	)
 	(gr_rect
 		(start 0 0)
 		(end 95 95)

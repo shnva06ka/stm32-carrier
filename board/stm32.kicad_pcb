@@ -27458,5 +27458,26 @@
 		(net "/D1_F")
 		(uuid "e1dc5738-426b-4b5c-963e-7c653f265894")
 	)
+	(zone
+		(net "GND")
+		(layer "B.Cu")
+		(uuid "3d91a769-8add-42a9-bfcd-6ab2f6f93bbf")
+		(name "GND")
+		(hatch edge 0)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0)
+		(fill
+			(thermal_gap 0)
+			(thermal_bridge_width 0)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 0.3 0.3) (xy 94.7 0.3) (xy 94.7 94.7) (xy 0.3 94.7)
+			)
+		)
+	)
 	(embedded_fonts no)
 )

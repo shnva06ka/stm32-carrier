@@ -20,7 +20,7 @@
         "fields_ordered": [
           {
             "group_by": false,
-            "label": "Reference",
+            "label": "Designator",
             "name": "Reference",
             "show": true
           },
@@ -32,7 +32,7 @@
           },
           {
             "group_by": true,
-            "label": "Value",
+            "label": "Comment",
             "name": "Value",
             "show": true
           },
@@ -40,31 +40,31 @@
             "group_by": true,
             "label": "DNP",
             "name": "${DNP}",
-            "show": true
+            "show": false
           },
           {
             "group_by": true,
             "label": "Exclude from BOM",
             "name": "${EXCLUDE_FROM_BOM}",
-            "show": true
+            "show": false
           },
           {
             "group_by": true,
             "label": "Exclude from Board",
             "name": "${EXCLUDE_FROM_BOARD}",
-            "show": true
+            "show": false
           },
           {
             "group_by": true,
             "label": "Exclude from Simulation",
             "name": "${EXCLUDE_FROM_SIM}",
-            "show": true
+            "show": false
           },
           {
             "group_by": true,
             "label": "Exclude from Position Files",
             "name": "${EXCLUDE_FROM_POS_FILES}",
-            "show": true
+            "show": false
           },
           {
             "group_by": true,
@@ -76,14 +76,38 @@
             "group_by": false,
             "label": "Datasheet",
             "name": "Datasheet",
-            "show": true
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Description",
+            "name": "Description",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "Sim.Pins",
+            "name": "Sim.Pins",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "#",
+            "name": "${ITEM_NUMBER}",
+            "show": false
+          },
+          {
+            "group_by": false,
+            "label": "KiLib_Generator",
+            "name": "KiLib_Generator",
+            "show": false
           }
         ],
         "filter_scope": "reference",
         "filter_string": "",
         "group_symbols": true,
         "include_excluded_from_bom": true,
-        "name": "Default Editing",
+        "name": "",
         "sort_asc": true,
         "sort_field": "Reference"
       },
@@ -150,9 +174,46 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        {
+          "marker": {
+            "error_type": "DRCET_SILK_EDGE_CLEARANCE",
+            "items": [
+              {
+                "value": "0ea8a3e1-3972-442b-9c4d-b938e32346cb"
+              },
+              {
+                "value": "60c42eb9-acf7-489f-bef2-ea1d1f8e8561"
+              }
+            ],
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "21600000",
+              "y_nm": "95000000"
+            }
+          }
+        },
+        {
+          "marker": {
+            "error_type": "DRCET_SILK_EDGE_CLEARANCE",
+            "items": [
+              {
+                "value": "0ea8a3e1-3972-442b-9c4d-b938e32346cb"
+              },
+              {
+                "value": "2975bf60-3321-4a26-8e50-ef88a63fba51"
+              }
+            ],
+            "marker_type": "MT_DRC",
+            "position": {
+              "x_nm": "12400000",
+              "y_nm": "95000000"
+            }
+          }
+        }
+      ],
       "meta": {
-        "version": 3
+        "version": 4
       },
       "rule_severities": {
         "annular_width": "error",
@@ -762,7 +823,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../production/gerbers/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

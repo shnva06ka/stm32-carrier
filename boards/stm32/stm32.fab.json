@@ -1,0 +1,18 @@
+{
+  "kind": "pcb",
+  "name": "STM32 Carrier",
+  "source": "stm32.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 2,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "hasl",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 95.0,
+    "height_mm": 95.0,
+    "min_drill_mm": 0.3
+  }
+}

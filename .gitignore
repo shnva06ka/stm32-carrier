@@ -1,9 +1,11 @@
-# Backplane: KiCad's scratch, local history and build outputs (added when Backplane made this a git repository)
+# Backplane: KiCad's scratch, local history and build outputs
 *-backups/
 _autosave-*
 \#auto_saved_files\#
 *.lck
 ~*.lck
+*.lock
+.~*.lock
 *-bak
 *.bak
 fp-info-cache

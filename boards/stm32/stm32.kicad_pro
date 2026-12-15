@@ -174,46 +174,9 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [
-        {
-          "marker": {
-            "error_type": "DRCET_SILK_EDGE_CLEARANCE",
-            "items": [
-              {
-                "value": "0ea8a3e1-3972-442b-9c4d-b938e32346cb"
-              },
-              {
-                "value": "60c42eb9-acf7-489f-bef2-ea1d1f8e8561"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "21600000",
-              "y_nm": "95000000"
-            }
-          }
-        },
-        {
-          "marker": {
-            "error_type": "DRCET_SILK_EDGE_CLEARANCE",
-            "items": [
-              {
-                "value": "0ea8a3e1-3972-442b-9c4d-b938e32346cb"
-              },
-              {
-                "value": "2975bf60-3321-4a26-8e50-ef88a63fba51"
-              }
-            ],
-            "marker_type": "MT_DRC",
-            "position": {
-              "x_nm": "12400000",
-              "y_nm": "95000000"
-            }
-          }
-        }
-      ],
+      "drc_exclusions": [],
       "meta": {
-        "version": 4
+        "version": 3
       },
       "rule_severities": {
         "annular_width": "error",
